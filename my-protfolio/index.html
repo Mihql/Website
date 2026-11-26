@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Bean & Brew | Coffee Shop</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Bean & Brew</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>Your Daily Dose of Happiness</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ab ut dolorum perferendis eveniet dolorem eaque
+                nulla, ex sit et ipsa accusamus quia at consequatur consequuntur sunt quo, tempore id. Beatae.</p>
+            <a href="#menu">Explore Our Menu</a>
+        </section>
+
+        <section class="about" id="about">
+            <h2>More Than Just Coffee</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente vel ut fugit commodi dolorem? Placeat
+                alias animi, eaque nam sed hic harum ea tempora iure! Nostrum deleniti officiis voluptates alias?</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et fuga ex quidem officia, voluptatem laudantium
+                quisquam possimus facilis voluptates expedita optio illum totam aut, consequuntur voluptate, error a
+                reiciendis tempore?</p>
+
+            <img style="width: 100px; height: 100px;" src="./Coffee.jpg"
+                alt="Freshly brewed coffee served beside roasted coffee beans">
+
+        </section>
+
+        <section class="menu" id="menu"> <!-- CSS-Grid-layout -->
+            <h2>Our Popular Coffees</h2>
+            <div class="menu-container">
+                <div class="menu-card"><img src="./images/Coffee-one.jpg"
+                        alt="Freshly brewed Espresso served beside roasted coffee beans">
+                    <h3>Espresso</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique optio corrupti harum eligendi
+                        veritatis recusandae aperiam accusantium dignissimos iusto eius, nisi voluptatem impedit
+                        voluptates
+                        nostrum ullam dolore sit praesentium alias.</p>
+                    <p>Price : 120</p>
+                </div>
+
+                <div class="menu-card"><img src="./images/Coffee-two.jpg"
+                        alt="Freshly brewed and creamed Cappuccino topped with sprinkles and cream">
+                    <h3>Cappuccino</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam iste voluptatem, officia similique
+                        recusandae doloribus ipsum est, aut, facilis voluptatibus voluptates reiciendis. Magnam delectus
+                        quod
+                        omnis cumque blanditiis animi consequuntur.</p>
+                    <p>Price : 180</p>
+                </div>
+
+                <div class="menu-card"><img src="./images/Ice-Coffee.jpg" alt="Ice Latte freshly blendered and brewed">
+                    <h3>Iced Latte</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Delectus cum voluptatibus rerum
+                        perspiciatis
+                        autem iusto totam incidunt ducimus culpa! Esse natus autem harum pariatur blanditiis dolore aut
+                        necessitatibus, veniam dolorem.</p>
+                    <p>Price : 200</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="gallery" id="gallery">
+            <h2>Our Coffee Moments</h2>
+            <div class="gallery-container">
+                <div class="gallery-card"><img src="./images/Gallery-one.jpg" alt="Warm soothing atmosphere"></div>
+                <div class="gallery-card"><img src="./images/Gallery-two.jpg" alt="Coffee preparation"></div>
+                <div class="gallery-card"><img src="./images/Gallery-three.jpg" alt="Coffee products"></div>
+                <div class="gallery-card"><img src="./images/Gallery-four.jpg"
+                        alt="Warm lighting and authentic vintage experience"></div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <h3>James</h3>
+                    <p>"The best coffee and the most relaxing atmosphere in town."</p>
+                    <p>Rating: 4 out of 5 stars</p>
+                </div>
+                <div class="testimonial-card">
+                    <h3>Westie</h3>
+                    <p>"I love their cappuccino. It's become my daily ritual."</p>
+                    <p>Rating: 5 out of 5 stars</p>
+                </div>
+                <div class="testimonial-card">
+                    <h3>Lucia</h3>
+                    <p>Friendly staff, great coffee, and a cozy place to work.</p>
+                    <p>Rating: 4.5 out of 5 stars</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Get in Touch</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laboriosam tempore voluptas aliquam, commodi
+                eveniet impedit sequi quasi quos rerum! Aut autem repudiandae ratione, enim fugit quae? Quia ratione
+                provident cum!</p>
+            <form action="">
+                <label for="full-name">Full name</label>
+                <input type="text" name="full-name" required id="full-name">
+                <label for="email">Email</label>
+                <input type="email" name="email" required id="email">
+                <label for="subject">Subject</label>
+                <input type="text" name="subject" id="subject">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" minlength="20"
+                    placeholder="Write your message here..."></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <h2>Bean & Brew</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita, numquam nulla fugit vero error est
+                nihil cum doloremque voluptates minima debitis saepe necessitatibus. Eligendi rem ipsa saepe obcaecati,
+                repellat molestias.</p>
+            <nav>
+                <div class="quick-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+            <address>Contact information: Email: coffeeshop@gmail.com Phone: 7341231234</address>
+            <small>© 2026 Bean & Brew. All rights reserved.</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>
